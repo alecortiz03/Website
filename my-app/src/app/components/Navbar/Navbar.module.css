@@ -1,0 +1,26 @@
+.Navbar{
+    display: flex;
+    width: 100%;
+    height: clamp(70px, 5vw, 90px);
+    font-family: var(--font-press);
+    /*font-family: var(--font-vt323);*/
+    border-width: 0.5rem 0rem 0.5rem 0rem;
+    border-color: black;
+    border-style: solid;
+    margin-top: 1rem;
+  
+}
+.Home{
+    text-decoration: none;
+    color: inherit;
+    align-self: center;
+    padding-left: 2rem;
+    font-size: 1.6rem;;
+}
+.Blog{
+    text-decoration: none;
+    color: inherit;
+    align-self: center;
+    padding-left: 2rem;
+    font-size: 1.6rem;
+}
