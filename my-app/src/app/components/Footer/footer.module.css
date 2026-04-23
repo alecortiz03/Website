@@ -8,6 +8,6 @@
     background-position: center;
     background-repeat: no-repeat;
     height: clamp(70px, 5vw, 120px);
-
+    border: black solid 0.3rem;
 
 }
