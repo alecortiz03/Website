@@ -2,5 +2,22 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    cursor: url("/Assets/cursor.png") 0 0, auto;
+
+}
+html,
+body {
+    height: 100%;
     background-color: #DFFFE2;
+
+}
+
+.pageWrapper {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.mainContent {
+    flex: 1;
 }

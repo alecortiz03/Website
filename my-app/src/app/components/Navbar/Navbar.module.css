@@ -14,13 +14,26 @@
     text-decoration: none;
     color: inherit;
     align-self: center;
-    padding-left: 2rem;
-    font-size: 1.6rem;;
+    margin-left: 3rem;
+    font-size: 1.6rem;
 }
 .Blog{
     text-decoration: none;
     color: inherit;
     align-self: center;
-    padding-left: 2rem;
+    margin-left: 6rem;
     font-size: 1.6rem;
+}
+.CannabisNug{
+    height: clamp(50px, 4vw, 70px);
+    width: auto;
+    margin-left: 1rem;
+    margin-right: 1rem;
+}
+.Active {
+    background-color: #FF4D8D;
+    color: #DFFFE2;
+    padding: 0.4rem 1rem;
+    border: 3px solid #B30059;
+    border-radius: 6px;
 }
